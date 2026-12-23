@@ -1,0 +1,17 @@
+sector,step,rows_in,rows_out,rows_affected
+retail-demand,store names trimmed and title-cased,3135,3135,62
+retail-demand,exact duplicate rows removed,3135,3120,15
+retail-demand,negative units set to missing,3120,3120,12
+retail-demand,units missing (kept; see modelling),3120,3120,49
+clinic-no-shows,exact duplicate rows removed,4020,4000,20
+clinic-no-shows,duplicate appointment ID values removed,4000,4000,0
+clinic-no-shows,slot labels trimmed and case-fixed,4020,4020,80
+clinic-no-shows,unknown slot labels (should be 0),4020,4020,0
+clinic-no-shows,SMS reminder Y/N variants mapped to Yes/No,4000,4000,120
+clinic-no-shows,ages outside 0-110 set to missing,4000,4000,20
+clinic-no-shows,travel distance missing (kept; see modelling),4000,4000,120
+property-enquiries,exact duplicate rows removed,2512,2500,12
+property-enquiries,duplicate enquiry ID values removed,2500,2500,0
+property-enquiries,channel names trimmed and case-fixed,2512,2512,37
+property-enquiries,negative response hours set to missing,2500,2500,12
+property-enquiries,response hours missing (kept; see modelling),2500,2500,62

@@ -1,0 +1,34 @@
+{
+  "retail-demand": {
+    "rows_available": 3120,
+    "rows_modelled": 2803,
+    "rows_dropped_missing_features": 317,
+    "train_rows": 2328,
+    "test_rows": 475,
+    "train_period": "2023-01-30 to 2025-06-23",
+    "test_period": "2025-06-30 to 2025-12-22",
+    "series": 20,
+    "test_weeks": 26
+  },
+  "clinic-no-shows": {
+    "rows_available": 4000,
+    "train_rows": 3197,
+    "test_rows": 803,
+    "train_period": "2024-01-01 to 2025-08-04",
+    "test_period": "2025-08-05 to 2025-12-30",
+    "base_rate_train": 0.1204,
+    "test_no_show_rate": 0.1295,
+    "age_missing_filled": 20,
+    "travel_missing_filled": 120
+  },
+  "property-enquiries": {
+    "rows_available": 2500,
+    "train_rows": 1993,
+    "test_rows": 507,
+    "train_period": "2024-01-01 to 2025-08-14",
+    "test_period": "2025-08-15 to 2025-12-30",
+    "base_rate_train": 0.296,
+    "test_viewing_rate": 0.3018,
+    "response_missing_filled": 62
+  }
+}
